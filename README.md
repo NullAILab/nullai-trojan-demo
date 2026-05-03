@@ -1,5 +1,7 @@
 # Trojan Application Builder
 
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/Tests-30%20passing-brightgreen) ![License](https://img.shields.io/badge/License-MIT-green)
+
 Security defenders can't detect what they don't understand.  This project builds
 a complete educational trojan from scratch: a legitimate calculator GUI runs in
 the foreground while a background thread collects system information, encrypts it
@@ -163,15 +165,6 @@ Expected: **30 tests passed**.  No GUI, no network, no filesystem writes.
 
 ---
 
-## Learning Objectives
-
-- [ ] Understand the dual-thread trojan architecture
-- [ ] Understand how Fernet (AES + HMAC) protects exfiltrated data
-- [ ] Understand cross-platform persistence mechanisms
-- [ ] Understand anti-analysis heuristics and their limitations
-- [ ] Write a YARA rule that detects this specific trojan
-- [ ] Analyse the trojan with Wireshark, Process Monitor, or strings
-
 ---
 
 ## References
@@ -189,4 +182,3 @@ MIT — see [LICENSE](LICENSE).  Read the Responsible Use Guidelines.
 
 ---
 
-*NullAI Lab — Trojan Application Builder (Educational)*
