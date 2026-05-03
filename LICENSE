@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 NullAI Lab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+────────────────────────────────────────────────────────────────────────────
+
+RESPONSIBLE USE GUIDELINES
+
+This software is an educational demonstration of trojan malware architecture.
+
+PERMITTED USE
+  - Running ONLY inside an isolated virtual machine with no internet access
+  - Security education, malware analysis training, and blue team exercises
+  - Understanding trojan anatomy to improve detection and defence capabilities
+  - Academic research into persistence, exfiltration, and evasion techniques
+
+STRICT PROHIBITION
+  This software MUST NOT be:
+  - Run on any system you do not own or have explicit written permission to test
+  - Deployed against production systems or real users under any circumstances
+  - Modified to communicate with external servers
+  - Used for unauthorized access, surveillance, or harassment
+
+RESPONSIBLE REMINDER
+  Understanding how trojans work is the first step in defending against them.
+  All C2 communication in this demo targets localhost only.  Treat this code
+  like a loaded firearm in a training range — useful in context, dangerous
+  outside it.  The authors accept no liability for misuse.
